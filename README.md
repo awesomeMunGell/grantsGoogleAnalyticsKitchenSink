@@ -1,4 +1,4 @@
-# legendse
+# grantsGoogleAnalyticsKitchenSink
 **what is it** this if fork of [nanogui](https://github.com/wjakob/nanogui) modified for WASM and GLES (*nanovg* and *nanogui* source files modified)
 
 **live demo** [link](https://danilw.github.io/GLSL-howto/nanogui/nanogui.html)
